@@ -1,0 +1,10 @@
+C:\Users\влад\Source\Repos\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe.config
+C:\Users\влад\Source\Repos\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe
+C:\Users\влад\Source\Repos\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.pdb
+C:\Users\влад\Source\Repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp23.csproj.AssemblyReference.cache
+C:\Users\влад\Source\Repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form1.resources
+C:\Users\влад\Source\Repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Properties.Resources.resources
+C:\Users\влад\Source\Repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp23.csproj.GenerateResource.cache
+C:\Users\влад\Source\Repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp23.csproj.CoreCompileInputs.cache
+C:\Users\влад\Source\Repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.exe
+C:\Users\влад\Source\Repos\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.pdb
